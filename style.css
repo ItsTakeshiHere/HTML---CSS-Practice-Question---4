@@ -1,0 +1,16 @@
+body { font-family: sans-serif; background: #fafafa; text-align: center; }
+
+.gallery img {
+  width: 30%;
+  margin: 1%;
+  display: inline-block;
+  border-radius: 8px;
+}
+
+@media (max-width: 768px) {
+  .gallery img { width: 45%; }
+}
+
+@media (max-width: 480px) {
+  .gallery img { width: 90%; }
+}
